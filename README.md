@@ -1,6 +1,6 @@
 # NexoOps (versão cliente)
 
-Primeira versão do NexoOps, feita sob medida para um cliente que precisava disparar promoções e atender por WhatsApp em várias regiões ao mesmo tempo. Depois ela virou a base da versão comercial, a [NexoOps Studio](https://github.com/jardel-mateus/nexoops-studio).
+Primeira versão do NexoOps, que desenvolvi em dupla com João Matheus Borba, feita sob medida para um cliente que precisava disparar promoções e atender por WhatsApp em várias regiões ao mesmo tempo. Depois ela virou a base da versão comercial, a [NexoOps Studio](https://github.com/jardel-mateus/nexoops-studio).
 
 ## O problema
 
